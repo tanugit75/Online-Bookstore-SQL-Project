@@ -93,4 +93,4 @@ SELECT DISTINCT c.city, SUM(o.total_amount) FROM customers c JOIN orders o ON c.
 --8) Find the customer who spent the most on orders
 SELECT c.customer_id, c.name, SUM(o.total_amount) FROM customers c JOIN orders o ON c.customer_id = o.customer_id GROUP BY c.customer_id ORDER BY SUM(o.total_amount) DESC LIMIT 1;
 --9) Calculate the stock remaining after fulfilling all orders
-SELECT b.book_id, b.title, b.author, b.stock - COALESCE(SUM(o.quantity),0) AS remaining_stock FROM books b LEFT JOIN orders o ON b.book_id = o.book_id GROUP BY b.book_id, b.title, b.author, b.stock ORDER BY b.order_id;
+SELECT b.book_id, b.title, b.author, b.stock - COALESCE(SUM(o.quantity),0) AS remaining_stock FROM books b LEFT JOIN orders o ON b.book_id = o.book_id GROUP BY b.book_id, b.title, b.author, b.stock ORDER BY remaining_stock;
