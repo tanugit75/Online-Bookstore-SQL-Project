@@ -1,14 +1,14 @@
 # Online Bookstore SQL Project
 
 ## Overview
-A PostgreSQL project focused on analysing an online bookstore database to explore sales performance, customer purchasing patterns, book genres, and inventory.
+A PostgreSQL project based on an online bookstore database. It explores book sales, customer purchasing patterns, revenue, and inventory using SQL queries.
 
 ## Tech Stack
 - PostgreSQL
 - pgAdmin 4
 
 ## Database Schema
-The database consists of three tables:
+The database contains three tables:
 - **Books:** Book details, genres, prices, and stock.
 - **Customers:** Customer details and locations.
 - **Orders:** Order dates, quantities, and transaction amounts.
@@ -30,12 +30,22 @@ The database consists of three tables:
 - Customer spending patterns
 - Inventory analysis
 
+## Dataset
+The Books, Customers, and Orders CSV files used in this project were provided by **Satish Dhawale** as part of his SQL course and project tutorial. These datasets are included in the `Dataset/` folder.
+
+## Acknowledgement
+This project was completed as a learning exercise by following **Satish Dhawale's Online Bookstore SQL Project** tutorial. Credit goes to Satish Dhawale for the project guidance and for providing the datasets.
+
 ## Repository Structure
-- `SQL_Project1_OnlineBookStore.sql` – SQL queries for database creation and analysis.
-- `Books.csv` – Books dataset.
-- `Customers.csv` – Customers dataset.
-- `Orders.csv` – Orders dataset.
-- `Screenshots/` – Query outputs and project screenshots.
+```text
+Online-Bookstore-SQL-Project/
+├── Dataset/
+│   ├── Books.csv
+│   ├── Customers.csv
+│   └── Orders.csv
+├── SQL_Project1_OnlineBookStore.sql
+└── README.md
+```
 
 ## Tools
-Developed and executed using PostgreSQL in pgAdmin 4.
+SQL queries were written and executed using PostgreSQL in pgAdmin 4.
